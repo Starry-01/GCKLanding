@@ -176,28 +176,6 @@ button {
 }
 
 
-.logo .brand-name {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 0.35em;
-}
-
-.logo .brand-garis {
-    font-family: 'Nunito', sans-serif;
-    font-weight: 800;
-}
-
-.logo .brand-cipta-karsa {
-    font-family: 'Fira Sans', sans-serif;
-    font-weight: 400;
-}
-
-.loading-screen span,
-#loading-screen span {
-    font-family: 'Fira Sans', sans-serif;
-    font-weight: 600;
-}
-
 /* =========================
    NAVBAR
 ========================= */
@@ -411,6 +389,39 @@ button {
     letter-spacing: 0.08em;
 }
 
+
+/* Nunito and Fira Sans are applied to website content, not the logo. */
+.hero h1,
+.about-content h2,
+.section-heading h2,
+.philosophy h2,
+.services-heading h2,
+.contact h2 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.hero h1 span,
+.about-content h2 span,
+.section-heading h2 span,
+.philosophy h2 span,
+.services-heading h2 span,
+.contact h2 span {
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.hero-description,
+.about-content > p:not(.eyebrow),
+.project-description,
+.philosophy p:last-child,
+.service-item p,
+.contact-inner > p:not(.eyebrow) {
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 400;
+}
 
 /* =========================
    HERO
