@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600&family=Nunito:wght@800&display=swap');
+
 /* =========================
    RESET
 ========================= */
@@ -173,6 +175,28 @@ button {
     pointer-events: none;
 }
 
+
+.logo .brand-name {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.35em;
+}
+
+.logo .brand-garis {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+}
+
+.logo .brand-cipta-karsa {
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 400;
+}
+
+.loading-screen span,
+#loading-screen span {
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 600;
+}
 
 /* =========================
    NAVBAR
